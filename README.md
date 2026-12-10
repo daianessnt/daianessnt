@@ -2,10 +2,7 @@
 📚 I have a degree in Public Administration from UDESC (Santa Catarina State University), and I am currently pursuing a Bachelor's degree in Database Management at Senac.<br/>
 📍 Based in Florianópolis, Brazil.
 
-<br/>
 
-![Daiane GitHub stats](https://github-readme-stats.vercel.app/api?username=daianessnt&show_icons=true&theme=gruvbox)
-<br/>
 ### Languages and Tools:
 <div style="display: inline_block"><br/>  
 	<img  align="center" alt="html5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" border="20" />          
