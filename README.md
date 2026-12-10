@@ -1,5 +1,5 @@
 ### Hello, nice to meet you! I'm Daiane 👩‍💻
-📚 I'm an Public Administration undergraduate student.<br/>
+📚 I have a degree in Public Administration from UDESC (Santa Catarina State University), and I am currently pursuing a Bachelor's degree in Database Management at Senac.<br/>
 📍 Based in Florianópolis, Brazil.
 
 <br/>
